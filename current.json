@@ -6239,21 +6239,9 @@
     },
     {
       "activeVariantId": "lat_pulldown",
-      "actualResult": {
-        "load": {
-          "kind": "numeric",
-          "mode": "total",
-          "unit": "kg",
-          "value": 70
-        },
-        "reps": [
-          12,
-          12,
-          12
-        ]
-      },
-      "actualSetCount": 3,
-      "completed": true,
+      "actualResult": null,
+      "actualSetCount": null,
+      "completed": false,
       "currentSessionOverride": null,
       "edited": false,
       "exerciseFamilyId": "vertical_pull",
@@ -6277,7 +6265,7 @@
       "issueNotes": null,
       "name": "Lat Pulldown",
       "order": 4,
-      "outcome": "completed",
+      "outcome": "planned",
       "persistentPrimaryVariantId": "lat_pulldown",
       "plannedPrimaryVariantId": "lat_pulldown",
       "prescription": {
@@ -6864,20 +6852,9 @@
     },
     {
       "activeVariantId": "chest_supported_incline_dumbbell_reverse_fly",
-      "actualResult": {
-        "load": {
-          "kind": "numeric",
-          "mode": "per_hand",
-          "unit": "kg",
-          "value": 6
-        },
-        "reps": [
-          15,
-          15
-        ]
-      },
-      "actualSetCount": 2,
-      "completed": true,
+      "actualResult": null,
+      "actualSetCount": null,
+      "completed": false,
       "currentSessionOverride": null,
       "edited": false,
       "exerciseFamilyId": "rear_deltoid_horizontal_abduction",
@@ -6900,7 +6877,7 @@
       "issueNotes": null,
       "name": "Chest-Supported Incline Dumbbell Reverse Fly",
       "order": 6,
-      "outcome": "completed",
+      "outcome": "planned",
       "persistentPrimaryVariantId": "chest_supported_incline_dumbbell_reverse_fly",
       "plannedPrimaryVariantId": "chest_supported_incline_dumbbell_reverse_fly",
       "prescription": {
@@ -8523,21 +8500,9 @@
       },
       {
         "activeVariantId": "lat_pulldown",
-        "actualResult": {
-          "load": {
-            "kind": "numeric",
-            "mode": "total",
-            "unit": "kg",
-            "value": 70
-          },
-          "reps": [
-            12,
-            12,
-            12
-          ]
-        },
-        "actualSetCount": 3,
-        "completed": true,
+        "actualResult": null,
+        "actualSetCount": null,
+        "completed": false,
         "currentSessionOverride": null,
         "edited": false,
         "exerciseFamilyId": "vertical_pull",
@@ -8561,7 +8526,7 @@
         "issueNotes": null,
         "name": "Lat Pulldown",
         "order": 4,
-        "outcome": "completed",
+        "outcome": "planned",
         "persistentPrimaryVariantId": "lat_pulldown",
         "plannedPrimaryVariantId": "lat_pulldown",
         "prescription": {
@@ -9148,20 +9113,9 @@
       },
       {
         "activeVariantId": "chest_supported_incline_dumbbell_reverse_fly",
-        "actualResult": {
-          "load": {
-            "kind": "numeric",
-            "mode": "per_hand",
-            "unit": "kg",
-            "value": 6
-          },
-          "reps": [
-            15,
-            15
-          ]
-        },
-        "actualSetCount": 2,
-        "completed": true,
+        "actualResult": null,
+        "actualSetCount": null,
+        "completed": false,
         "currentSessionOverride": null,
         "edited": false,
         "exerciseFamilyId": "rear_deltoid_horizontal_abduction",
@@ -9184,7 +9138,7 @@
         "issueNotes": null,
         "name": "Chest-Supported Incline Dumbbell Reverse Fly",
         "order": 6,
-        "outcome": "completed",
+        "outcome": "planned",
         "persistentPrimaryVariantId": "chest_supported_incline_dumbbell_reverse_fly",
         "plannedPrimaryVariantId": "chest_supported_incline_dumbbell_reverse_fly",
         "prescription": {
@@ -16897,7 +16851,7 @@
     "progressionDisabledSessions": 0,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-01T11:52:30.340Z",
+  "responseGeneratedAt": "2026-12-03T13:09:19.185Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
@@ -49599,7 +49553,7 @@
   ],
   "sessionIssues": [],
   "slotSelections": {},
-  "sourceStateUpdatedAt": "2026-12-01T11:51:51.805Z",
+  "sourceStateUpdatedAt": "2026-12-03T13:08:46.441Z",
   "supplementReference": {
     "excluded": [
       "BCAA",
