@@ -16805,12 +16805,12 @@
         "totalStrengthSessions": 18
       },
       "phase_3": {
-        "completedStrengthSessions": 23,
+        "completedStrengthSessions": 24,
         "sequence": [
           "phase3_strength_a",
           "phase3_strength_b"
         ],
-        "status": "active",
+        "status": "completed",
         "totalStrengthSessions": 24
       },
       "phase_4": {
@@ -16955,7 +16955,7 @@
     "progressionDisabledSessions": 1,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-06T16:18:01.933Z",
+  "responseGeneratedAt": "2026-12-06T16:37:04.693Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
