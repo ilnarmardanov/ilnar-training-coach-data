@@ -5361,7 +5361,7 @@
         "reps": [
           12,
           12,
-          6
+          12
         ]
       },
       "issue": null,
@@ -5387,6 +5387,7 @@
           "mode": "base_resistance"
         },
         "reps": [
+          12,
           12,
           12
         ]
@@ -5640,7 +5641,7 @@
         "reps": [
           12,
           12,
-          6
+          12
         ]
       }
     },
@@ -7674,7 +7675,7 @@
           "reps": [
             12,
             12,
-            6
+            12
           ]
         },
         "issue": null,
@@ -7700,6 +7701,7 @@
             "mode": "base_resistance"
           },
           "reps": [
+            12,
             12,
             12
           ]
@@ -7953,7 +7955,7 @@
           "reps": [
             12,
             12,
-            6
+            12
           ]
         }
       },
@@ -16955,7 +16957,7 @@
     "progressionDisabledSessions": 1,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-07T12:03:34.292Z",
+  "responseGeneratedAt": "2026-12-07T12:16:03.895Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
