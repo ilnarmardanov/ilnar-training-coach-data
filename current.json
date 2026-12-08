@@ -5270,6 +5270,11 @@
       "date": "2026-10-13",
       "recordedAt": "2026-10-13T08:49:03.053Z",
       "valueKg": 56.1
+    },
+    {
+      "date": "2026-12-08",
+      "recordedAt": "2026-12-08T06:31:33.811Z",
+      "valueKg": 57.7
     }
   ],
   "cardioPlan": {
@@ -16742,7 +16747,7 @@
       "amountKcalPerDay": 0,
       "requiresConfirmation": false,
       "type": "keep",
-      "weeklyChangeKg": 0.13741733379742424
+      "weeklyChangeKg": 0.1554590416762689
     },
     "weightGainTargetKgPerWeek": {
       "maximum": 0.3,
@@ -16957,7 +16962,7 @@
     "progressionDisabledSessions": 1,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-07T12:16:03.895Z",
+  "responseGeneratedAt": "2026-12-08T06:32:08.207Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
@@ -50471,7 +50476,7 @@
   ],
   "sessionIssues": [],
   "slotSelections": {},
-  "sourceStateUpdatedAt": "2026-12-07T11:42:57.200Z",
+  "sourceStateUpdatedAt": "2026-12-08T06:31:33.811Z",
   "supplementReference": {
     "excluded": [
       "BCAA",
