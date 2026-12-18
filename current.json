@@ -8600,7 +8600,7 @@
       "actualSetCount": null,
       "completed": false,
       "currentSessionOverride": null,
-      "edited": false,
+      "edited": true,
       "exerciseFamilyId": "anti_rotation",
       "exerciseId": "pallof_press",
       "exerciseNote": null,
@@ -8832,8 +8832,8 @@
           "value": 20
         },
         "reps": [
-          12,
-          12
+          15,
+          15
         ]
       }
     }
@@ -11384,7 +11384,7 @@
         "actualSetCount": null,
         "completed": false,
         "currentSessionOverride": null,
-        "edited": false,
+        "edited": true,
         "exerciseFamilyId": "anti_rotation",
         "exerciseId": "pallof_press",
         "exerciseNote": null,
@@ -11616,8 +11616,8 @@
             "value": 20
           },
           "reps": [
-            12,
-            12
+            15,
+            15
           ]
         }
       }
@@ -18618,7 +18618,7 @@
     "progressionDisabledSessions": 0,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-18T04:28:42.647Z",
+  "responseGeneratedAt": "2026-12-18T04:29:49.091Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
@@ -54686,7 +54686,7 @@
   ],
   "sessionIssues": [],
   "slotSelections": {},
-  "sourceStateUpdatedAt": "2026-12-18T04:28:29.122Z",
+  "sourceStateUpdatedAt": "2026-12-18T04:28:37.999Z",
   "supplementReference": {
     "excluded": [
       "BCAA",
