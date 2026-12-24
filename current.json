@@ -18593,7 +18593,7 @@
     "progressionDisabledSessions": 0,
     "reviewRequired": false
   },
-  "responseGeneratedAt": "2026-12-24T08:28:07.055Z",
+  "responseGeneratedAt": "2026-12-24T08:32:08.017Z",
   "retainedProgression": {
     "progressionTracks": {
       "chest_press:2x10-12": {
@@ -56575,7 +56575,7 @@
   ],
   "sessionIssues": [],
   "slotSelections": {},
-  "sourceStateUpdatedAt": "2026-12-24T08:27:29.073Z",
+  "sourceStateUpdatedAt": "2026-12-24T08:31:28.104Z",
   "supplementReference": {
     "excluded": [
       "BCAA",
